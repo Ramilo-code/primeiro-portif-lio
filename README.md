@@ -1,0 +1,1 @@
+Sou Raúl Emílio, desenvolvedor Full Stack apaixonado por tecnologia, design e soluções digitais que geram impacto real. Neste portfólio, apresento meus projetos, habilidades e experiências, mostrando como combino criatividade, lógica e inovação para criar websites e aplicações funcionais, modernas e responsivas.
